@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.5
+
+* Reduce intensity of the created/deleted text segments background
+
+## 0.0.4
+
+* Add support for highlighting booleans
+
 ## 0.0.3
 
 * Separate color for constant and number
